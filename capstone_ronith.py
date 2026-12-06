@@ -134,8 +134,10 @@ plt.ylabel("Product Category")
 plt.tight_layout()
 plt.savefig("charts/q1_category_by_region.png", dpi=150, bbox_inches="tight")
 plt.close()
-# Finding: [WRITE YOUR OWN: the top category, its $ and %, and whether it
-# leads in all four regions or which region is different]
+# Finding: Electronics had the highest net revenue at $823,584.22 (41.4% of
+#  total net revenue), while Toys had the lowest at $48,773.52. Electronics
+#  was the top-performing category in all four regions: East, North, South,
+#  and West.
 
 # ── 6. BUSINESS QUESTION 2 ────────────────────────────────────
 region_stats = four_regions.groupby("region").agg(
@@ -169,8 +171,10 @@ fig.suptitle("Order Value vs. Sales Volume by Region")
 plt.tight_layout()
 plt.savefig("charts/q2_region_value_vs_volume.png", dpi=150, bbox_inches="tight")
 plt.close()
-# Finding: [WRITE YOUR OWN: which region leads in average order revenue (with
-# $, which leads in quantity (with units), and whether they are the same]
+# Finding: The West had the highest average order revenue at $459.67 per
+#  order, 29.3% higher than the East's $355.39. However, the South had the
+#  highest total quantity sold at 5,348 units, so the region with the highest
+#  average order revenue was not the region with the highest sales volume.
 
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
 print("\nQ3 - Date range:", df["order_date"].min().date(), "to", df["order_date"].max().date())
@@ -200,8 +204,10 @@ plt.legend()
 plt.tight_layout()
 plt.savefig("charts/q3_monthly_revenue.png", dpi=150, bbox_inches="tight")
 plt.close()
-# Finding: [WRITE YOUR OWN: best and worst months with $ and % vs. average,
-# and what pattern the year shows]
+# Finding: December had the highest net revenue at $210,190.29 (26.9% above
+#  the monthly average), while January had the lowest at $121,595.78 (26.6%
+#  below). October (+14.4%), November (+24.9%), and December all performed
+#  above average, and December's revenue was 72.9% higher than January's.
 
 # ── 8. SAVE CLEAN DATA ────────────────────────────────────────
 df.to_csv("data/clean_data.csv", index=False)
